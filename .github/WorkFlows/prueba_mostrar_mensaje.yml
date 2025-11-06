@@ -1,0 +1,12 @@
+name: Prueba de mensaje github acation 
+on:
+   push:
+     branches: [main]
+
+jobs:
+  bulid:
+    runs-on: ubuntu-latest
+    steps:
+     name: Mostrar mensaje
+     run:
+     echo: ¡hola!
